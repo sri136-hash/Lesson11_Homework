@@ -1,0 +1,11 @@
+num=int(input("Enter a number:"))
+
+sum=0
+count=0
+digit=num
+
+while digit>0:
+    count+=1
+    digit=digit//10
+
+print("There are",count,"digits in number",num)
